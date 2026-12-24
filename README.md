@@ -14,10 +14,7 @@ The Moon only ever shows us one of its two sides. Web applications do the same: 
 
 The part people touch. Fast pages, clear states, and motion that explains what just happened.
 
-<img src="./assets/logos/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript">
-<img src="./assets/logos/react.svg" width="52" height="52" alt="React" title="React">
-<img src="./assets/logos/nextjs.svg" width="52" height="52" alt="Next.js" title="Next.js">
-<img src="./assets/logos/tailwindcss.svg" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS">
+<p><img src="./assets/logos/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript"> <img src="./assets/logos/react.svg" width="52" height="52" alt="React" title="React"> <img src="./assets/logos/nextjs.svg" width="52" height="52" alt="Next.js" title="Next.js"> <img src="./assets/logos/tailwindcss.svg" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS"></p>
 
 TypeScript, React, Next.js, Tailwind CSS
 
@@ -28,11 +25,7 @@ TypeScript, React, Next.js, Tailwind CSS
 
 The part nobody sees until it breaks. Transactions, queues, live updates and careful data.
 
-<img src="./assets/logos/nestjs.svg" width="52" height="52" alt="NestJS" title="NestJS">
-<img src="./assets/logos/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL">
-<img src="./assets/logos/prisma.svg" width="52" height="52" alt="Prisma" title="Prisma">
-<img src="./assets/logos/redis.svg" width="52" height="52" alt="Redis" title="Redis">
-<img src="./assets/logos/socketio.svg" width="52" height="52" alt="Socket.IO" title="Socket.IO">
+<p><img src="./assets/logos/nestjs.svg" width="52" height="52" alt="NestJS" title="NestJS"> <img src="./assets/logos/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL"> <img src="./assets/logos/prisma.svg" width="52" height="52" alt="Prisma" title="Prisma"> <img src="./assets/logos/redis.svg" width="52" height="52" alt="Redis" title="Redis"> <img src="./assets/logos/socketio.svg" width="52" height="52" alt="Socket.IO" title="Socket.IO"></p>
 
 NestJS, PostgreSQL, Prisma, Redis, Socket.IO
 
@@ -60,9 +53,7 @@ NestJS, PostgreSQL, Prisma, Redis, Socket.IO
 
 ## Launch and orbit
 
-<img src="./assets/logos/docker.svg" width="52" height="52" alt="Docker" title="Docker">
-<img src="./assets/logos/aws.svg" width="52" height="52" alt="Amazon Web Services" title="Amazon Web Services">
-<img src="./assets/logos/git.svg" width="52" height="52" alt="Git" title="Git">
+<p><img src="./assets/logos/docker.svg" width="52" height="52" alt="Docker" title="Docker"> <img src="./assets/logos/aws.svg" width="52" height="52" alt="Amazon Web Services" title="Amazon Web Services"> <img src="./assets/logos/git.svg" width="52" height="52" alt="Git" title="Git"></p>
 
 Docker packs it, Amazon Web Services runs it, Git remembers how it got there.
 
